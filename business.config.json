@@ -1,0 +1,16 @@
+{
+  "businessName": "J R Electric",
+  "industry": "Licensed electrical contractor",
+  "primaryLocation": "Visalia, California",
+  "serviceArea": "Visalia and Tulare County, California",
+  "primaryPhone": "(559) 901-8858",
+  "phoneLink": "tel:+15599018858",
+  "schemaPhone": "+1-559-901-8858",
+  "license": "California C-10 Electrical Contractor #1141870",
+  "corePromise": "Same-day electrical service",
+  "positioning": "Reliable electricians, trusted results",
+  "trustPoints": ["Licensed", "Bonded", "Insured"],
+  "owner": "Joshua Michael Reyes",
+  "websiteUrl": "https://jreusa.com/",
+  "formEndpoint": ""
+}
